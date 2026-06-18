@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+outputs/
+grpo_saved_lora/
+
+*.log
+*.pt
+*.bin
+*.ckpt
+*.safetensors
